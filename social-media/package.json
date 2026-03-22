@@ -1,0 +1,33 @@
+{
+  "name": "social-media",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F server dev",
+    "db:push": "turbo -F @social-media/db db:push",
+    "db:studio": "turbo -F @social-media/db db:studio",
+    "db:generate": "turbo -F @social-media/db db:generate",
+    "db:migrate": "turbo -F @social-media/db db:migrate"
+  },
+  "dependencies": {
+    "@social-media/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@social-media/config": "workspace:*",
+    "@types/node": "catalog:",
+    "turbo": "^2.6.3",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.11.1"
+}

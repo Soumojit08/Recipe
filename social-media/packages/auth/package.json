@@ -1,0 +1,28 @@
+{
+  "name": "@social-media/auth",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/prisma-adapter": "^1.5.5",
+    "@social-media/db": "workspace:*",
+    "@social-media/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "stripe": "catalog:",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@social-media/config": "workspace:*",
+    "typescript": "^5"
+  }
+}

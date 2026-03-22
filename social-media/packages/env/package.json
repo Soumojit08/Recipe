@@ -1,0 +1,20 @@
+{
+  "name": "@social-media/env",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./server": "./src/server.ts",
+    "./web": "./src/web.ts"
+  },
+  "dependencies": {
+    "@t3-oss/env-core": "^0.13.10",
+    "dotenv": "catalog:",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@social-media/config": "workspace:*",
+    "@types/node": "catalog:",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@social-media/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@social-media/auth": "workspace:*",
+    "@social-media/db": "workspace:*",
+    "@social-media/env": "workspace:*",
+    "@ts-rest/core": "catalog:",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@jest/globals": "catalog:",
+    "@social-media/config": "workspace:*",
+    "@types/express": "catalog:",
+    "@types/jest": "catalog:",
+    "jest": "catalog:",
+    "jest-environment-jsdom": "catalog:",
+    "ts-jest": "catalog:",
+    "typescript": "^5"
+  }
+}
